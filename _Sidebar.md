@@ -1,1 +1,2 @@
-# PetTracker :dog: :mouse: :tiger:
+# PetTracker :dog:
+* [Search Syntax](Search-Syntax)
