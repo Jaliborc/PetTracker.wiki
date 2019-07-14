@@ -1,7 +1,9 @@
 PetTracker is capable of filtering species in the world map and rivals in the journal using simple text searches. As in most search engines, typing plain text will leave the engine to understand what you are looking for, by perform a smart search. And, most of the times, that is all you will need.
 
 ## What is Searched
-The behavior of searching rivals and pet species is exactly the same. What changes are the proprieties associated with each one. Here we list what is browsed for each type of search:
+The behavior of searching rivals and pet species is exactly the same. What changes are the proprieties associated with each one. For example, it take into account the pets you own and chooses the _highest leveled pet of the best rarity_ of a specie as the **Best Pet** of that specie.
+
+Here we list what is browsed for each type of search:
 
 ### Species
 * Name
@@ -9,8 +11,8 @@ The behavior of searching rivals and pet species is exactly the same. What chang
 * Source (Vendor, Battle,... etc)
 * Ability Names
 * Flavor Text
-* Best Pet Rarity (highest owned rarity)
-* Best Pet Level (highest level of highest owned rarity)
+* **Best Pet** Rarity (highest owned rarity)
+* **Best Pet** Level (highest level of highest owned rarity)
 
 ### Rivals
 * Name
@@ -30,5 +32,17 @@ There are situations were you may want to make more specific searches. For examp
 * `>`, `<`, `<=`, `=>` - Performs comparisons on numerical searches. For example, typing `>15` will find all rivals with average level **HIGHER** than 15.
 
 ## Keywords
-### Quality
+### Rarity
+Rarity can be seen as a numeric variable. For example `Epic > Rare`. However, it is still identified as a set of keywords, that you can use to browse for rarity. The exact keywords change from client locale to locale, but for the English client they are:
+
+1. None/Missing
+1. Poor
+1. Common
+1. Uncommon
+1. Rare
+1. Epic
+1. Legendary
+
 ### Quest Status
+* Completed
+* Available
