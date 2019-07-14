@@ -4,10 +4,11 @@ But there are situations were you may want to make more specific searches. For e
 
 ## What is Searched
 
+
 ## Search Operators
-* `!` - Negates a search. For example, `!q:epic` will find all items that are **NOT** epic.
-* `|` - Joins two searches. Typing `q:epic|t:weapon` will find all items that are either epic **OR** weapons.
-* `&` - Intersects two searches. For instance, `q:epic&t:weapon` will find all items that are epic **AND** weapons
-* `>`, `<`, `<=`, `=>` - Performs comparisons on numerical searches. For example, typing `lvl: >30` will find all items with level **HIGHER** than 30.
+* `!` - Negates a search. For example, `!dragon` will find all pets that are **NOT** classified as dragons.
+* `|` - Joins two searches. Typing `uncommon|rare` will find all pets of uncommon **OR** rare rarity.
+* `&` - Intersects two searches. For instance, `dragon&epic` will find all dragon pets of epic rarity.
+* `>`, `<`, `<=`, `=>` - Performs comparisons on numerical searches. For example, typing `>15` will find all rivals with average level **HIGHER** than 15.
 
 ## Quality Keywords
