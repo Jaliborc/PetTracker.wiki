@@ -32,7 +32,9 @@ There are situations were you may want to make more specific searches. For examp
 * `>`, `<`, `<=`, `=>` - Performs comparisons on numerical searches. For example, typing `>15` will find all rivals with average level **HIGHER** than 15.
 
 ## Operator Priority
-Operators that combine queries - `|` and `&` - have priority over all the other operators. Negation - `!` - has priority over the remainder.
+Comparison operators have priority over all others, and cannot be chained (a constant needs to be provided in either side). Negation `!` has priority over operators that combine queries - `|` and `&`. The last two are performed in order.
+
+Parenthesis are not supported, as the search system is intended for common users not for experts.
 
 ## Keywords
 ### Rarity
