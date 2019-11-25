@@ -1,7 +1,7 @@
-PetTracker is capable of filtering species in the world map and rivals in the journal using simple text searches. As in most search engines, typing plain text will leave the engine to understand what you are looking for, by perform a smart search. And, most of the times, that is all you will need.
+PetTracker is capable of filtering species in the world map and rivals in the journal using simple text searches. As in most search engines, typing plain text will leave the engine to understand what you are looking for, by performing a smart search. And, most of the times, that is all you will need.
 
 ## What is Searched
-The behavior of searching rivals and pet species is exactly the same. What changes are the proprieties associated with each one. For example, it take into account the pets you own and chooses the _highest leveled pet of the best rarity_ of a specie as the **Best Pet** of that specie.
+The behavior of searching rivals and pet species is exactly the same. What changes are the proprieties associated with each one. For example, it takes into account the pets you own and chooses the _highest leveled pet of the best rarity_ of a species as the **Best Pet** of that species.
 
 Here we list what is browsed for each type of search:
 
@@ -24,7 +24,7 @@ Here we list what is browsed for each type of search:
 * Quest Item/Currency Reward Names
 
 ## Search Operators
-There are situations were you may want to make more specific searches. For example, typing "banana" will find any species with "banana" in their name, but typing "dragon" will find both species that have "dragon" in their name, as well any species in the "dragon" category.
+There are situations where you may want to make more specific searches. For example, typing "banana" will find any species with "banana" in their name, but typing "dragon" will find both species that have "dragon" in their name, as well any species in the "dragon" category.
 
 * `!` - Negates a search. For example, `!dragon` will find all species that are **NOT** classified as dragons.
 * `|` - Joins two searches. Typing `uncommon|rare` will find all rivals with uncommon **OR** rare teams.
